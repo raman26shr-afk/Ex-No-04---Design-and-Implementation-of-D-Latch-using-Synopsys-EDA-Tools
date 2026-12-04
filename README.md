@@ -58,8 +58,8 @@ The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools,
 ## Output
 
 ### 1. Transient Analysis Output
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 140945" src="https://github.com/user-attachments/assets/94e6d381-3cae-47ec-8652-e2b4d34f4015" />
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 141147" src="https://github.com/user-attachments/assets/bc68fef1-4b87-4d55-a8c9-a3b5194fc279" />
 
 ## Results
 1. Successfully designed the D Latch using Synopsys EDA tools.
