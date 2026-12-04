@@ -48,17 +48,18 @@ The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools,
 
 ### 2. Schematic of D Latch
 
-<img width="1188" height="708" alt="WhatsApp Image 2026-11-03 at 11 21 13 AM" src="https://github.com/user-attachments/assets/661d7a95-d2ac-4ea0-a48c-7e53568ae59f" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 134932" src="https://github.com/user-attachments/assets/cea79d2c-d326-4902-9218-440a799a8b11" />
 
 ### 3. Transient Response Setup
 
-<img width="1600" height="596" alt="WhatsApp Image 2026-11-03 at 11 22 46 AM" src="https://github.com/user-attachments/assets/99b95e2e-1770-4be0-8aa6-da0f60e871ca" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 141147" src="https://github.com/user-attachments/assets/a64f6627-8c84-489e-bd6d-f10365bdfa8c" />
+
 
 ## Output
 
 ### 1. Transient Analysis Output
 
-<img width="1600" height="659" alt="WhatsApp Image 2026-11-03 at 11 21 42 AM" src="https://github.com/user-attachments/assets/1d44e4ec-c39d-4bd1-8b6d-db0b405c3a8a" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 141147" src="https://github.com/user-attachments/assets/bc68fef1-4b87-4d55-a8c9-a3b5194fc279" />
 
 ## Results
 1. Successfully designed the D Latch using Synopsys EDA tools.
