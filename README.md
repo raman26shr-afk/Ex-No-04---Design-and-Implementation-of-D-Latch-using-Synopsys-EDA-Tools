@@ -50,7 +50,7 @@ The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools,
 <img width="1920" height="1080" alt="Screenshot 2026-12-03 134932" src="https://github.com/user-attachments/assets/606855bf-5795-46dc-8a61-a2f96cd5c5fc" />
 
 ### 3. Transient Response Setup
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 134932" src="https://github.com/user-attachments/assets/e88c2931-264c-4c28-bca0-3b53f623a735" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 141147" src="https://github.com/user-attachments/assets/a2e79483-e181-473e-ae19-7b2c38ea55c3" />
 
 
 
